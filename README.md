@@ -4,7 +4,7 @@ A self-hosted ebook intake workbench. Drop EPUB or PDF files into a watch folder
 
 Paparr keeps an import history and verifies file content before publication. Originals are retained by default. Interrupted publication can resume from persisted job state.
 
-![Paparr showing the import queue, metadata choices and proposed library destination](docs/images/review-desktop.png)
+![Paparr’s desktop review workspace showing the import queue, metadata choices, and destination preview](docs/images/review-desktop.png)
 
 ## What works
 
