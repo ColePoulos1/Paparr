@@ -2,6 +2,11 @@
 @import "@astryxdesign/core/reset.css";
 @import "@astryxdesign/core/astryx.css";
 @import "@astryxdesign/theme-matcha/theme.css";
+@import "@fontsource-variable/alkatra";
+
+[data-astryx-theme="matcha"] {
+  --font-family-heading: "Alkatra Variable", Georgia, "Times New Roman", Times, serif;
+}
 
 body {
   margin: 0;
